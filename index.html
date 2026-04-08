@@ -12,7 +12,14 @@
   <body>
     <header class="header">
       <div class="container">
-        <img src="images/logo.png" alt="logo" class="logo" id="logo" />
+        <div class="logo-container">
+          <img src="images/logo.png" alt="logo" class="logo" id="logo" />
+          <div id="lightbox-overlay" class="lightbox">
+            <span id="close-btn">&times;</span>
+            <img id="lightbox-img" src="images/logo.png" alt="Zoomed Logo" />
+          </div>
+        </div>
+
         <div class="links">
           <span class="icons" id="menu-icon">
             <span></span><span></span><span></span>
@@ -32,7 +39,6 @@
         <p>
           Web Developer with a strong focus on React, Node.js, and modern web
           technologies. Dedicated to crafting seamless digital experiences
-      
         </p>
       </div>
     </div>
