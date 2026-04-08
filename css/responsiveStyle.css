@@ -7,18 +7,34 @@
   .container {
     width: 750px;
   }
-
 }
 
+@media (max-width: 768px) {
+  .landing .intro-text h1 {
+    font-size: 20px;
+  }
+
+  .landing .intro-text p {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+
+    color: #ffffff;
+  }
+}
 @media (min-width: 992px) {
   .container {
     width: 970px;
   }
 
+  .landing .intro-text {
+  }
 }
 
 @media (min-width: 1200px) {
   .container {
     width: 1170px;
+  }
+
+  .landing .intro-text {
   }
 }

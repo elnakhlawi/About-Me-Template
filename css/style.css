@@ -1,3 +1,8 @@
+:root{
+    --main-color:#000000;
+}
+
+
 * {
   box-sizing: border-box;
 }
@@ -60,6 +65,7 @@ body {
   right: 0;
   top: calc(100% + 20px);
   min-width: 200px;
+  z-index: 11;
 }
 
 .header .container .links ul::before {
@@ -96,4 +102,35 @@ body {
 }
 .menu-none {
   display: none;
+}
+
+
+.landing{
+    background-image: url('../images/maountain.png');
+    background-size: cover;
+    height: calc(100vh - 92.72px);
+}
+.landing .intro-text{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    -webkit-transform: translate(-50%,-50%);
+    -moz-transform: translate(-50%,-50%);
+    -ms-transform: translate(-50%,-50%);
+    -o-transform: translate(-50%,-50%);
+    text-align: center;
+    width: 700px;
+    max-width: 100%;
+    padding: 10px;
+}
+.landing .intro-text h1{
+    margin: 0;
+    color: var(--main-color);
+}
+
+.landing .intro-text p{
+   font-size: 19px;
+   line-height: 1.5;
+   color: #ffffff;
 }
