@@ -232,7 +232,7 @@ body {
     font-size: 12px;
   }
   .services-content{
-    margin: 0;
+    margin: 0 !important;
   }
 }
 .services {
