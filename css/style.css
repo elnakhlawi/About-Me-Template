@@ -231,7 +231,7 @@ body {
     top: -20px;
     font-size: 12px;
   }
-  .services-content{
+  .services-content {
     margin: 0 !important;
   }
 }
@@ -256,7 +256,6 @@ body {
   -ms-border-radius: 3px;
   -o-border-radius: 3px;
   /* flex-grow: 1; */
-
 }
 @media (max-width: 991px) {
   .services .services-content .serv {
@@ -267,7 +266,8 @@ body {
 }
 .services .services-content .serv i {
   color: #3435;
-  flex-basis: 40px;
+  flex-basis: 50px;
+  font-size: 30px;
 }
 .services .services-content .serv .text {
   flex: 1;
@@ -305,4 +305,52 @@ body {
   .services .image {
     display: none;
   }
+}
+
+.portfolio {
+  padding: 60px 0;
+  background-color: #f6f6f6;
+}
+
+.portfolio-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 80px;
+}
+.portfolio-content .card {
+  box-shadow: 1px 1px 8px -3px gray;
+  border-radius: 3px;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+  ;
+  background-color: white;
+}
+
+@media (max-width:768px) {
+    .portfolio-content .card{
+        text-align: center;
+    }
+    
+}
+.portfolio-content .card .info{
+    padding-inline: 20px;
+}
+
+
+.portfolio-content .card .info h3{
+    margin: 0;
+    padding-top: 15px;
+}
+
+.portfolio-content .card .info p{
+    margin-bottom: 5px;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+.portfolio-content .image {
+  width: 100%;
+  height: 250px;
 }
