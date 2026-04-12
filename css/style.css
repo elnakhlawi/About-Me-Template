@@ -428,6 +428,60 @@ body {
   }
 
   .aboutSection .about-content .about-image {
- display: none;
+    display: none;
   }
+}
+
+.contactSection {
+  padding: 60px 0;
+  background-color: #f6f6f6;
+}
+.contactSection .contact-content {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.contactSection .contact-content .lable {
+  font-size: 35px;
+  letter-spacing: -3px;
+  font-weight: 800;
+  margin-top: 15px;
+  color: #2c4755;
+}
+
+.contactSection .contact-content .link {
+  font-size: 30px;
+  letter-spacing: -3px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-top: -30px;
+  color: #98d3fb;
+  display: block;
+}
+
+.contactSection .contact-content .social-network {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin-top: 20px; */
+  font-size: 16px;
+}
+
+.contactSection .contact-content .social-network p{
+    font-weight: bold;  
+
+}
+.contactSection .contact-content .social-network i{
+    margin-left: 10px;
+    color:#2c4755
+
+}
+
+@media (max-width:767px){
+    .contactSection .contact-content .lable,
+    .contactSection .contact-content .link{
+        font-size: 25px;
+        padding: 5px;
+        letter-spacing: -2px;
+    }
 }
